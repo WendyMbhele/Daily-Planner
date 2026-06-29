@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Daily Planner</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="editText1">Date</string>
+    <string name="editText2">Must Do</string>
+    <string name="editText3">Appointments</string>
+    <string name="textView2">To Do List</string>
+    <string name="radioButton2">Groceries</string>
+    <string name="radioButton1">Gym</string>
+    <string name="editText4">Notes</string>
+    <string name="Button">Insert</string>
+    <string name="fabMargin">fab_margin</string>
+    <string name="menu_view">view</string>
+    <string name="menu_delete">delete</string>
+    <string name="menu_insert">insert</string>
+    <string name="deleteName">Name</string>
+    <string name="textviewName" />
+    <string name="dateDelete">Date</string>
+    <string name="buttonDelete">Delete</string>
+</resources>
